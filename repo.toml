@@ -71,8 +71,8 @@ fetch.pip.publish_pip_cache = false
 
 enable_compiler_version_check = true
 
-"platform:linux-x86_64".version_check_gcc_version = "11.*.*"
-"platform:linux-aarch64".version_check_gcc_version = "11.*.*"
+"platform:linux-x86_64".version_check_gcc_version = "13.*.*"
+"platform:linux-aarch64".version_check_gcc_version = "13.*.*"
 
 
 
